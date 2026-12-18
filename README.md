@@ -2,9 +2,8 @@
 
 C++ implementations for solving $3 \times 3$ systems of linear equations ($Ax = b$):
 
-- **Jacobi Iterative Method** (`Jacobi Method.cpp`) — with partial pivoting and diagonal dominance check.
-- **LU Factorization** (`LU_Method.cpp`) — interactive Doolittle-style $LU$ decomposition with forward/back substitution.
-
+- **Jacobi Iterative Method** ([`Jacobi Method.cpp`](Jacobi%20Method.cpp)) — with partial pivoting and diagonal dominance check.
+- **LU Factorization** ([`LU_Method.cpp`](LU_Method.cpp)) — interactive Doolittle-style LU decomposition with forward/back substitution.
 ## Methods Summary
 
 ### 1. Jacobi Iterative Method
